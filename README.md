@@ -8,4 +8,6 @@
 
 # **Anger Issues!!** Be mindful about that!
 
-## ۶ৎ Once again, please no weird remarks towards K1-B0!
+[![Persona-3-Reload.jpg](https://i.postimg.cc/43Q5wRFf/Persona-3-Reload.jpg)](https://postimg.cc/zL3KX6r6)
+
+## ۶ৎ Makoto Yuki #1 fan trust
